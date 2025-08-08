@@ -1,0 +1,41 @@
+{
+  "name": "car-service-bot",
+  "version": "1.0.0",
+  "description": "Telegram bot for car service maintenance tracking",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "tsx watch src/index.ts",
+    "migrate": "node dist/database/migrate.js"
+  },
+  "keywords": [
+    "telegram",
+    "bot",
+    "car",
+    "service",
+    "maintenance"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@langchain/community": "^0.0.28",
+    "axios": "^1.11.0",
+    "better-sqlite3": "^9.2.2",
+    "date-fns": "^3.0.6",
+    "dotenv": "^16.3.1",
+    "express": "^4.18.2",
+    "langchain": "^0.1.20",
+    "node-cron": "^3.0.3",
+    "telegraf": "^4.15.6",
+    "zod": "^3.22.4"
+  },
+  "devDependencies": {
+    "@types/better-sqlite3": "^7.6.8",
+    "@types/express": "^4.17.21",
+    "@types/node": "^20.10.6",
+    "@types/node-cron": "^3.0.11",
+    "tsx": "^4.7.0",
+    "typescript": "^5.3.3"
+  }
+}
